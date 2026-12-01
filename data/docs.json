@@ -808,5 +808,23 @@
   "sistema": "Concurso-oposición",
   "bolsa": false,
   "plazo": "2026-12-25"
+ },
+ "BOE-A-2026-25252": {
+  "prov": "Valencia",
+  "cc": "Comunidad Valenciana",
+  "bop": null,
+  "id": "BOE-A-2026-25252",
+  "fecha": "2026-12-01",
+  "titulo": "Resolución de 23 de noviembre de 2026, del Consorcio Provincial de Bomberos de Valencia, referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25252",
+  "fuente": "BOE",
+  "entidad": "Consorcio Provincial de Bomberos de Valencia",
+  "tipo": "bombero",
+  "doc": "convocatoria",
+  "plazas": 0,
+  "grupo": "",
+  "sistema": "Oposición",
+  "bolsa": false,
+  "plazo": "2026-12-11"
  }
 }

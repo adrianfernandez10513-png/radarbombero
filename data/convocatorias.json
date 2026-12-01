@@ -1,6 +1,34 @@
 {
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-01",
  "fichas": [
+  {
+   "id": "consorcio-provincial-de-bomberos-de-valencia-bombero",
+   "n": "Consorcio Provincial de Bomberos de Valencia",
+   "prov": "Valencia",
+   "cc": "Comunidad Valenciana",
+   "pl": 0,
+   "tipo": "bombero",
+   "g": "",
+   "sis": "Oposición",
+   "tasa": null,
+   "bolsa": false,
+   "plazo": "2026-12-11",
+   "docs": [
+    {
+     "id": "BOE-A-2026-25252",
+     "fecha": "2026-12-01",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 23 de noviembre de 2026, del Consorcio Provincial de Bomberos de Valencia, referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25252",
+     "fuente": "BOE"
+    }
+   ],
+   "bop": null,
+   "nov": "Convocatoria",
+   "nd": "2026-12-01",
+   "fase": "abierto",
+   "plazo_estimado": true
+  },
   {
    "id": "ayuntamiento-de-almeria-bombero",
    "n": "Ayuntamiento de Almería",
@@ -374,7 +402,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-02",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
@@ -402,7 +430,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-02",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
@@ -430,7 +458,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-02",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
