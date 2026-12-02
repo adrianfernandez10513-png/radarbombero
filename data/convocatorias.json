@@ -1,6 +1,106 @@
 {
- "actualizado": "2026-12-01",
+ "actualizado": "2026-12-02",
  "fichas": [
+  {
+   "id": "sin-entidad-bombero",
+   "n": "Entidad sin identificar",
+   "prov": "Bizkaia",
+   "cc": "País Vasco",
+   "pl": 9,
+   "tipo": "bombero",
+   "g": "",
+   "sis": "Concurso-oposición",
+   "tasa": null,
+   "bolsa": false,
+   "plazo": "2026-12-30",
+   "docs": [
+    {
+     "id": "BOE-A-2026-18605",
+     "fecha": "2026-09-04",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 27 de agosto de 2026, del Consorcio para la Gestión del Servicio de Prevención y Extinción de Incendios de la Diputación Provincial de Badajoz, referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18605",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-18938",
+     "fecha": "2026-09-10",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 2 de septiembre de 2026, del Consorcio Comarcal para la Prestación del Servicio de Prevención y Extinción de Incendios y Salvamento de la Comarca Sierra de Cazorla (Jaén), referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18938",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-19080",
+     "fecha": "2026-09-12",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 2 de septiembre de 2026, del Consorcio Comarcal para la Prestación del Servicio de Prevención y Extinción de Incendios y Salvamento de la Comarca Sierra de Segura (Jaén), referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19080",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-19093",
+     "fecha": "2026-09-12",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 4 de septiembre de 2026, de la Diputación Provincial de Albacete, referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19093",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-19139",
+     "fecha": "2026-09-14",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 5 de septiembre de 2026, de la Ciudad Autónoma de Ceuta, referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19139",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-19731",
+     "fecha": "2026-09-23",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 15 de septiembre de 2026, de la Diputación Provincial de Granada, Organismo Autónomo Agencia Provincial de Extinción de Incendios, referente a la convocatoria para proveer una plaza.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19731",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-20411",
+     "fecha": "2026-10-01",
+     "doc": "convocatoria",
+     "titulo": "Resolución 1351/2026, de 15 de mayo, de la Dirección Gerencia de la Red de Salud Mental de Bizkaia, por la que se convoca concurso para la provisión de puesto de trabajo de Jefe/a de Unidad de Salud Mental del Centro de Salud Mental de Adultos de Bombero Etxaniz.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20411",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-23807",
+     "fecha": "2026-11-13",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 10 de noviembre de 2026, de la Diputación Provincial de Cuenca, referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23807",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-24746",
+     "fecha": "2026-11-25",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 18 de noviembre de 2026, de la Diputación Provincial de Granada, Organismo Autónomo Agencia Provincial de Extinción de Incendios, referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24746",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-25323",
+     "fecha": "2026-12-02",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 26 de noviembre de 2026, de la Diputación Foral de Bizkaia, referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25323",
+     "fuente": "BOE"
+    }
+   ],
+   "bop": null,
+   "nov": "Convocatoria",
+   "nd": "2026-12-02",
+   "fase": "abierto",
+   "plazo_estimado": true
+  },
   {
    "id": "consorcio-provincial-de-bomberos-de-valencia-bombero",
    "n": "Consorcio Provincial de Bomberos de Valencia",
@@ -102,98 +202,6 @@
    "plazo_estimado": true
   },
   {
-   "id": "sin-entidad-bombero",
-   "n": "Entidad sin identificar",
-   "prov": "Granada",
-   "cc": "Andalucía",
-   "pl": 9,
-   "tipo": "bombero",
-   "g": "",
-   "sis": "Oposición",
-   "tasa": null,
-   "bolsa": false,
-   "plazo": "2026-12-09",
-   "docs": [
-    {
-     "id": "BOE-A-2026-18605",
-     "fecha": "2026-09-04",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 27 de agosto de 2026, del Consorcio para la Gestión del Servicio de Prevención y Extinción de Incendios de la Diputación Provincial de Badajoz, referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18605",
-     "fuente": "BOE"
-    },
-    {
-     "id": "BOE-A-2026-18938",
-     "fecha": "2026-09-10",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 2 de septiembre de 2026, del Consorcio Comarcal para la Prestación del Servicio de Prevención y Extinción de Incendios y Salvamento de la Comarca Sierra de Cazorla (Jaén), referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18938",
-     "fuente": "BOE"
-    },
-    {
-     "id": "BOE-A-2026-19080",
-     "fecha": "2026-09-12",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 2 de septiembre de 2026, del Consorcio Comarcal para la Prestación del Servicio de Prevención y Extinción de Incendios y Salvamento de la Comarca Sierra de Segura (Jaén), referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19080",
-     "fuente": "BOE"
-    },
-    {
-     "id": "BOE-A-2026-19093",
-     "fecha": "2026-09-12",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 4 de septiembre de 2026, de la Diputación Provincial de Albacete, referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19093",
-     "fuente": "BOE"
-    },
-    {
-     "id": "BOE-A-2026-19139",
-     "fecha": "2026-09-14",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 5 de septiembre de 2026, de la Ciudad Autónoma de Ceuta, referente a la convocatoria para proveer puesto de trabajo por el sistema de libre designación.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19139",
-     "fuente": "BOE"
-    },
-    {
-     "id": "BOE-A-2026-19731",
-     "fecha": "2026-09-23",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 15 de septiembre de 2026, de la Diputación Provincial de Granada, Organismo Autónomo Agencia Provincial de Extinción de Incendios, referente a la convocatoria para proveer una plaza.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19731",
-     "fuente": "BOE"
-    },
-    {
-     "id": "BOE-A-2026-20411",
-     "fecha": "2026-10-01",
-     "doc": "convocatoria",
-     "titulo": "Resolución 1351/2026, de 15 de mayo, de la Dirección Gerencia de la Red de Salud Mental de Bizkaia, por la que se convoca concurso para la provisión de puesto de trabajo de Jefe/a de Unidad de Salud Mental del Centro de Salud Mental de Adultos de Bombero Etxaniz.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20411",
-     "fuente": "BOE"
-    },
-    {
-     "id": "BOE-A-2026-23807",
-     "fecha": "2026-11-13",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 10 de noviembre de 2026, de la Diputación Provincial de Cuenca, referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23807",
-     "fuente": "BOE"
-    },
-    {
-     "id": "BOE-A-2026-24746",
-     "fecha": "2026-11-25",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 18 de noviembre de 2026, de la Diputación Provincial de Granada, Organismo Autónomo Agencia Provincial de Extinción de Incendios, referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24746",
-     "fuente": "BOE"
-    }
-   ],
-   "bop": null,
-   "nov": "Convocatoria",
-   "nd": "2026-11-25",
-   "fase": "abierto",
-   "plazo_estimado": true
-  },
-  {
    "id": "ayuntamiento-de-la-oliva-las-palmas-conductor",
    "n": "Ayuntamiento de La Oliva (Las Palmas)",
    "prov": "Las Palmas",
@@ -282,7 +290,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-17",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
