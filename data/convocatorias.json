@@ -1,6 +1,70 @@
 {
- "actualizado": "2026-12-02",
+ "actualizado": "2026-12-03",
  "fichas": [
+  {
+   "id": "consorcio-provincial-de-bomberos-de-valencia-bombero",
+   "n": "Consorcio Provincial de Bomberos de Valencia",
+   "prov": "Valencia",
+   "cc": "Comunidad Valenciana",
+   "pl": 0,
+   "tipo": "bombero",
+   "g": "",
+   "sis": "Oposición",
+   "tasa": null,
+   "bolsa": false,
+   "plazo": "2026-12-11",
+   "docs": [
+    {
+     "id": "BOE-A-2026-25252",
+     "fecha": "2026-12-01",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 23 de noviembre de 2026, del Consorcio Provincial de Bomberos de Valencia, referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25252",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-25412",
+     "fecha": "2026-12-03",
+     "doc": "correccion",
+     "titulo": "Resolución de 1 de diciembre de 2026, del Consorcio Provincial de Bomberos de Valencia, de corrección de errores de la de 23 de noviembre de 2026, referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25412",
+     "fuente": "BOE"
+    }
+   ],
+   "bop": null,
+   "nov": "Corrección de errores",
+   "nd": "2026-12-03",
+   "fase": "abierto",
+   "plazo_estimado": true
+  },
+  {
+   "id": "ayuntamiento-de-bilbao-bizkaia-bombero",
+   "n": "Ayuntamiento de Bilbao (Bizkaia)",
+   "prov": "Bizkaia",
+   "cc": "País Vasco",
+   "pl": 2,
+   "tipo": "bombero",
+   "g": "",
+   "sis": "Concurso-oposición",
+   "tasa": null,
+   "bolsa": false,
+   "plazo": "2026-12-31",
+   "docs": [
+    {
+     "id": "BOE-A-2026-25430",
+     "fecha": "2026-12-03",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Bilbao (Bizkaia), referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25430",
+     "fuente": "BOE"
+    }
+   ],
+   "bop": null,
+   "nov": "Convocatoria",
+   "nd": "2026-12-03",
+   "fase": "abierto",
+   "plazo_estimado": true
+  },
   {
    "id": "sin-entidad-bombero",
    "n": "Entidad sin identificar",
@@ -98,34 +162,6 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-12-02",
-   "fase": "abierto",
-   "plazo_estimado": true
-  },
-  {
-   "id": "consorcio-provincial-de-bomberos-de-valencia-bombero",
-   "n": "Consorcio Provincial de Bomberos de Valencia",
-   "prov": "Valencia",
-   "cc": "Comunidad Valenciana",
-   "pl": 0,
-   "tipo": "bombero",
-   "g": "",
-   "sis": "Oposición",
-   "tasa": null,
-   "bolsa": false,
-   "plazo": "2026-12-11",
-   "docs": [
-    {
-     "id": "BOE-A-2026-25252",
-     "fecha": "2026-12-01",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 23 de noviembre de 2026, del Consorcio Provincial de Bomberos de Valencia, referente a la convocatoria para proveer puestos de trabajo por el sistema de libre designación.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25252",
-     "fuente": "BOE"
-    }
-   ],
-   "bop": null,
-   "nov": "Convocatoria",
-   "nd": "2026-12-01",
    "fase": "abierto",
    "plazo_estimado": true
   },

@@ -844,5 +844,41 @@
   "sistema": "Concurso-oposición",
   "bolsa": false,
   "plazo": "2026-12-30"
+ },
+ "BOE-A-2026-25412": {
+  "prov": "",
+  "cc": "",
+  "bop": null,
+  "id": "BOE-A-2026-25412",
+  "fecha": "2026-12-03",
+  "titulo": "Resolución de 1 de diciembre de 2026, del Consorcio Provincial de Bomberos de Valencia, de corrección de errores de la de 23 de noviembre de 2026, referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25412",
+  "fuente": "BOE",
+  "entidad": "Consorcio Provincial de Bomberos de Valencia",
+  "tipo": "bombero",
+  "doc": "correccion",
+  "plazas": 0,
+  "grupo": "",
+  "sistema": "Oposición",
+  "bolsa": false,
+  "plazo": null
+ },
+ "BOE-A-2026-25430": {
+  "prov": "Bizkaia",
+  "cc": "País Vasco",
+  "bop": null,
+  "id": "BOE-A-2026-25430",
+  "fecha": "2026-12-03",
+  "titulo": "Resolución de 27 de noviembre de 2026, del Ayuntamiento de Bilbao (Bizkaia), referente a la convocatoria para proveer varias plazas.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25430",
+  "fuente": "BOE",
+  "entidad": "Ayuntamiento de Bilbao (Bizkaia)",
+  "tipo": "bombero",
+  "doc": "convocatoria",
+  "plazas": 2,
+  "grupo": "",
+  "sistema": "Concurso-oposición",
+  "bolsa": false,
+  "plazo": "2026-12-31"
  }
 }
