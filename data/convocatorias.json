@@ -1,6 +1,50 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "fichas": [
+  {
+   "id": "ayuntamiento-de-castello-de-la-plana-castellon-castello-bombero",
+   "n": "Ayuntamiento de Castelló de la Plana (Castellón/Castelló)",
+   "prov": "Castellón",
+   "cc": "Comunidad Valenciana",
+   "pl": 2,
+   "tipo": "bombero",
+   "g": "",
+   "sis": "Concurso-oposición",
+   "tasa": null,
+   "bolsa": false,
+   "plazo": "2026-12-22",
+   "docs": [
+    {
+     "id": "BOE-A-2026-20044",
+     "fecha": "2026-09-28",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 17 de septiembre de 2026, del Ayuntamiento de Castelló de la Plana (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20044",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-24079",
+     "fecha": "2026-11-17",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 11 de noviembre de 2026, del Ayuntamiento de Castelló de la Plana (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24079",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-25791",
+     "fecha": "2026-12-08",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Castelló de la Plana (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25791",
+     "fuente": "BOE"
+    }
+   ],
+   "bop": null,
+   "nov": "Convocatoria",
+   "nd": "2026-12-08",
+   "fase": "abierto",
+   "plazo_estimado": true
+  },
   {
    "id": "consorcio-provincial-de-bomberos-de-valencia-bombero",
    "n": "Consorcio Provincial de Bomberos de Valencia",
@@ -294,42 +338,6 @@
    "plazo_estimado": true
   },
   {
-   "id": "ayuntamiento-de-castello-de-la-plana-castellon-castello-bombero",
-   "n": "Ayuntamiento de Castelló de la Plana (Castellón/Castelló)",
-   "prov": "Castellón",
-   "cc": "Comunidad Valenciana",
-   "pl": 2,
-   "tipo": "bombero",
-   "g": "",
-   "sis": "Concurso-oposición",
-   "tasa": null,
-   "bolsa": false,
-   "plazo": "2026-12-01",
-   "docs": [
-    {
-     "id": "BOE-A-2026-20044",
-     "fecha": "2026-09-28",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 17 de septiembre de 2026, del Ayuntamiento de Castelló de la Plana (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20044",
-     "fuente": "BOE"
-    },
-    {
-     "id": "BOE-A-2026-24079",
-     "fecha": "2026-11-17",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 11 de noviembre de 2026, del Ayuntamiento de Castelló de la Plana (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24079",
-     "fuente": "BOE"
-    }
-   ],
-   "bop": null,
-   "nov": "Convocatoria",
-   "nd": "2026-11-17",
-   "fase": "cerrado",
-   "plazo_estimado": true
-  },
-  {
    "id": "ayuntamiento-de-alacant-alicante-bombero",
    "n": "Ayuntamiento de Alacant/Alicante",
    "prov": "Alicante",
@@ -382,7 +390,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-09",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
@@ -410,7 +418,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-09",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {

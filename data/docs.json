@@ -880,5 +880,23 @@
   "sistema": "Concurso-oposición",
   "bolsa": false,
   "plazo": "2026-12-31"
+ },
+ "BOE-A-2026-25791": {
+  "prov": "Castellón",
+  "cc": "Comunidad Valenciana",
+  "bop": null,
+  "id": "BOE-A-2026-25791",
+  "fecha": "2026-12-08",
+  "titulo": "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Castelló de la Plana (Castellón/Castelló), referente a la convocatoria para proveer varias plazas.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25791",
+  "fuente": "BOE",
+  "entidad": "Ayuntamiento de Castelló de la Plana (Castellón/Castelló)",
+  "tipo": "bombero",
+  "doc": "convocatoria",
+  "plazas": 0,
+  "grupo": "",
+  "sistema": "Concurso-oposición",
+  "bolsa": false,
+  "plazo": "2026-12-22"
  }
 }
