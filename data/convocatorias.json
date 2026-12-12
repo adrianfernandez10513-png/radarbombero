@@ -1,6 +1,34 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "fichas": [
+  {
+   "id": "ayuntamiento-de-motril-granada-bombero",
+   "n": "Ayuntamiento de Motril (Granada)",
+   "prov": "Granada",
+   "cc": "Andalucía",
+   "pl": 6,
+   "tipo": "bombero",
+   "g": "",
+   "sis": "Oposición",
+   "tasa": null,
+   "bolsa": false,
+   "plazo": "2027-01-08",
+   "docs": [
+    {
+     "id": "BOE-A-2026-26136",
+     "fecha": "2026-12-12",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Motril (Granada), referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26136",
+     "fuente": "BOE"
+    }
+   ],
+   "bop": null,
+   "nov": "Convocatoria",
+   "nd": "2026-12-12",
+   "fase": "abierto",
+   "plazo_estimado": true
+  },
   {
    "id": "ayuntamiento-de-cuenca-conductor",
    "n": "Ayuntamiento de Cuenca",
@@ -106,7 +134,7 @@
    "bop": null,
    "nov": "Corrección de errores",
    "nd": "2026-12-03",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {

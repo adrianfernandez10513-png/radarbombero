@@ -916,5 +916,23 @@
   "sistema": "Concurso-oposición",
   "bolsa": false,
   "plazo": "2027-01-06"
+ },
+ "BOE-A-2026-26136": {
+  "prov": "Granada",
+  "cc": "Andalucía",
+  "bop": null,
+  "id": "BOE-A-2026-26136",
+  "fecha": "2026-12-12",
+  "titulo": "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Motril (Granada), referente a la convocatoria para proveer varias plazas.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26136",
+  "fuente": "BOE",
+  "entidad": "Ayuntamiento de Motril (Granada)",
+  "tipo": "bombero",
+  "doc": "convocatoria",
+  "plazas": 6,
+  "grupo": "",
+  "sistema": "Oposición",
+  "bolsa": false,
+  "plazo": "2027-01-08"
  }
 }
