@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-14",
  "fichas": [
+  {
+   "id": "ayuntamiento-de-palencia-bombero",
+   "n": "Ayuntamiento de Palencia",
+   "prov": "Palencia",
+   "cc": "Castilla y León",
+   "pl": 2,
+   "tipo": "bombero",
+   "g": "",
+   "sis": "Concurso-oposición",
+   "tasa": null,
+   "bolsa": false,
+   "plazo": "2027-01-11",
+   "docs": [
+    {
+     "id": "BOE-A-2026-24878",
+     "fecha": "2026-11-26",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 20 de noviembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24878",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-26207",
+     "fecha": "2026-12-14",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer una plaza.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26207",
+     "fuente": "BOE"
+    }
+   ],
+   "bop": null,
+   "nov": "Convocatoria",
+   "nd": "2026-12-14",
+   "fase": "abierto",
+   "plazo_estimado": true
+  },
   {
    "id": "ayuntamiento-de-motril-granada-bombero",
    "n": "Ayuntamiento de Motril (Granada)",
@@ -306,34 +342,6 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-27",
-   "fase": "abierto",
-   "plazo_estimado": true
-  },
-  {
-   "id": "ayuntamiento-de-palencia-bombero",
-   "n": "Ayuntamiento de Palencia",
-   "prov": "Palencia",
-   "cc": "Castilla y León",
-   "pl": 2,
-   "tipo": "bombero",
-   "g": "",
-   "sis": "Concurso-oposición",
-   "tasa": null,
-   "bolsa": false,
-   "plazo": "2026-12-24",
-   "docs": [
-    {
-     "id": "BOE-A-2026-24878",
-     "fecha": "2026-11-26",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 20 de noviembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24878",
-     "fuente": "BOE"
-    }
-   ],
-   "bop": null,
-   "nov": "Convocatoria",
-   "nd": "2026-11-26",
    "fase": "abierto",
    "plazo_estimado": true
   },

@@ -934,5 +934,23 @@
   "sistema": "Oposición",
   "bolsa": false,
   "plazo": "2027-01-08"
+ },
+ "BOE-A-2026-26207": {
+  "prov": "Palencia",
+  "cc": "Castilla y León",
+  "bop": null,
+  "id": "BOE-A-2026-26207",
+  "fecha": "2026-12-14",
+  "titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer una plaza.",
+  "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26207",
+  "fuente": "BOE",
+  "entidad": "Ayuntamiento de Palencia",
+  "tipo": "bombero",
+  "doc": "convocatoria",
+  "plazas": 1,
+  "grupo": "",
+  "sistema": "Concurso-oposición",
+  "bolsa": false,
+  "plazo": "2027-01-11"
  }
 }
