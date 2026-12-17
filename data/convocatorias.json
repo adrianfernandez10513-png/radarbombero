@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "fichas": [
+  {
+   "id": "consorcio-de-extincion-de-incendios-y-salvamento-de-alicante-alicante-alacant-bombero",
+   "n": "Consorcio de Extinción de Incendios y Salvamento de Alicante (Alicante/Alacant)",
+   "prov": "Alicante",
+   "cc": "Comunidad Valenciana",
+   "pl": 10,
+   "tipo": "bombero",
+   "g": "",
+   "sis": "Concurso-oposición",
+   "tasa": null,
+   "bolsa": false,
+   "plazo": "2026-12-31",
+   "docs": [
+    {
+     "id": "BOE-A-2026-21264",
+     "fecha": "2026-10-13",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 2 de octubre de 2026, del Consorcio de Extinción de Incendios y Salvamento de Alicante (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21264",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-26436",
+     "fecha": "2026-12-17",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 2 de diciembre de 2026, del Consorcio de Extinción de Incendios y Salvamento de Alicante (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26436",
+     "fuente": "BOE"
+    }
+   ],
+   "bop": null,
+   "nov": "Convocatoria",
+   "nd": "2026-12-17",
+   "fase": "abierto",
+   "plazo_estimado": true
+  },
   {
    "id": "sin-entidad-bombero",
    "n": "Entidad sin identificar",
@@ -718,34 +754,6 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-10-21",
-   "fase": "cerrado",
-   "plazo_estimado": true
-  },
-  {
-   "id": "consorcio-de-extincion-de-incendios-y-salvamento-de-alicante-alicante-alacant-bombero",
-   "n": "Consorcio de Extinción de Incendios y Salvamento de Alicante (Alicante/Alacant)",
-   "prov": "Alicante",
-   "cc": "Comunidad Valenciana",
-   "pl": 10,
-   "tipo": "bombero",
-   "g": "",
-   "sis": "Concurso-oposición",
-   "tasa": null,
-   "bolsa": false,
-   "plazo": "2026-10-27",
-   "docs": [
-    {
-     "id": "BOE-A-2026-21264",
-     "fecha": "2026-10-13",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 2 de octubre de 2026, del Consorcio de Extinción de Incendios y Salvamento de Alicante (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21264",
-     "fuente": "BOE"
-    }
-   ],
-   "bop": null,
-   "nov": "Convocatoria",
-   "nd": "2026-10-13",
    "fase": "cerrado",
    "plazo_estimado": true
   },
