@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22",
+ "actualizado": "2026-12-23",
  "fichas": [
   {
    "id": "consorcio-de-extincion-de-incendios-y-salvamento-de-alicante-alicante-alacant-bombero",
@@ -306,7 +306,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-12-08",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
@@ -442,7 +442,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-24",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
@@ -470,7 +470,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-24",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
