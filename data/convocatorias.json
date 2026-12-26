@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25",
+ "actualizado": "2026-12-26",
  "fichas": [
   {
    "id": "ayuntamiento-de-albacete-especialista",
@@ -442,7 +442,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-11-27",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
