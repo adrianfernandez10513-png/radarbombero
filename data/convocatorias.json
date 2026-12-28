@@ -1,6 +1,42 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-28",
  "fichas": [
+  {
+   "id": "consorcio-de-bomberos-de-castellon-castellon-castello-bombero",
+   "n": "Consorcio de Bomberos de Castellón (Castellón/Castelló)",
+   "prov": "Castellón",
+   "cc": "Comunidad Valenciana",
+   "pl": 1,
+   "tipo": "bombero",
+   "g": "",
+   "sis": "Concurso-oposición",
+   "tasa": null,
+   "bolsa": false,
+   "plazo": "2027-01-11",
+   "docs": [
+    {
+     "id": "BOE-A-2026-26294",
+     "fecha": "2026-12-15",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 7 de diciembre de 2026, del Consorcio de Bomberos de Castellón (Castellón/Castelló), referente a la convocatoria para proveer una plaza.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26294",
+     "fuente": "BOE"
+    },
+    {
+     "id": "BOE-A-2026-27375",
+     "fecha": "2026-12-28",
+     "doc": "convocatoria",
+     "titulo": "Resolución de 21 de diciembre de 2026, del Consorcio de Bomberos de Castellón (Castellón/Castelló), referente a la convocatoria para proveer una plaza.",
+     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27375",
+     "fuente": "BOE"
+    }
+   ],
+   "bop": null,
+   "nov": "Convocatoria",
+   "nd": "2026-12-28",
+   "fase": "abierto",
+   "plazo_estimado": true
+  },
   {
    "id": "ayuntamiento-de-albacete-especialista",
    "n": "Ayuntamiento de Albacete",
@@ -170,34 +206,6 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-12-16",
-   "fase": "abierto",
-   "plazo_estimado": true
-  },
-  {
-   "id": "consorcio-de-bomberos-de-castellon-castellon-castello-bombero",
-   "n": "Consorcio de Bomberos de Castellón (Castellón/Castelló)",
-   "prov": "Castellón",
-   "cc": "Comunidad Valenciana",
-   "pl": 1,
-   "tipo": "bombero",
-   "g": "",
-   "sis": "Concurso-oposición",
-   "tasa": null,
-   "bolsa": false,
-   "plazo": "2026-12-29",
-   "docs": [
-    {
-     "id": "BOE-A-2026-26294",
-     "fecha": "2026-12-15",
-     "doc": "convocatoria",
-     "titulo": "Resolución de 7 de diciembre de 2026, del Consorcio de Bomberos de Castellón (Castellón/Castelló), referente a la convocatoria para proveer una plaza.",
-     "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26294",
-     "fuente": "BOE"
-    }
-   ],
-   "bop": null,
-   "nov": "Convocatoria",
-   "nd": "2026-12-15",
    "fase": "abierto",
    "plazo_estimado": true
   },
