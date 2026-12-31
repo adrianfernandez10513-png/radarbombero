@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30",
+ "actualizado": "2026-12-31",
  "fichas": [
   {
    "id": "consorcio-de-bomberos-de-castellon-castellon-castello-bombero",
@@ -206,7 +206,7 @@
    "bop": null,
    "nov": "Convocatoria",
    "nd": "2026-12-16",
-   "fase": "abierto",
+   "fase": "cerrado",
    "plazo_estimado": true
   },
   {
